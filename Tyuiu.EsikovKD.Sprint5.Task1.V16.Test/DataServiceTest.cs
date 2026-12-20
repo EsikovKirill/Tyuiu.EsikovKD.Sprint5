@@ -16,11 +16,11 @@ namespace Tyuiu.EsikovKD.Sprint5.Task1.V16.Test
             string path = ds.SaveToFileTextData(-5, 5);
             string[] lines = File.ReadAllLines(path);
             Assert.AreEqual(11, lines.Length);
-            Assert.AreEqual((3.3).ToString(), lines[0]);
-            Assert.AreEqual((0.65).ToString(), lines[4]);
-            Assert.AreEqual((0.0).ToString(), lines[5]);
-            Assert.AreEqual((-0.65).ToString(), lines[6]);
-            Assert.AreEqual((-3.3).ToString(), lines[10]);
+            Assert.AreEqual((3.3).ToString("F2"), lines[0]);
+            Assert.AreEqual((0.65).ToString("F2"), lines[4]);
+            Assert.AreEqual((0.0).ToString("F2"), lines[5]);
+            Assert.AreEqual((-0.65).ToString("F2"), lines[6]);
+            Assert.AreEqual((-3.3).ToString("F2"), lines[10]);
         }
     }
 }

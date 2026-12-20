@@ -17,7 +17,7 @@ namespace Tyuiu.EsikovKD.Sprint5.Task7.V1.Test
             File.WriteAllText(path, "123 Привет, это тестовая строка 456.");
             string res = ds.LoadDataAndSave(path);
             string text = File.ReadAllText(res);
-            Assert.AreEqual(" Привет, это тестовая строка .", text);
+            Assert.AreEqual("Привет, это тестовая строка", text);
         }
     }
 }

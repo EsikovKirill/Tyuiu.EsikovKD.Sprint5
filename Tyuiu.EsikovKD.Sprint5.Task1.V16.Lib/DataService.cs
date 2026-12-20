@@ -14,9 +14,9 @@ namespace Tyuiu.EsikovKD.Sprint5.Task1.V16.Lib
                 double fraction = denominator == 0 ? 0 : 2.0 * x / denominator;
                 double y = Math.Sin(x) + fraction - Math.Cos(x) * 4 * x;
                 y = Math.Round(y, 2);
-                lines.Add(y.ToString());
+                lines.Add(y.ToString("F2"));
             }
-            File.WriteAllText(path, string.Join(Environment.NewLine, lines));
+            File.WriteAllText(path, string.Join("\n", lines));
             return path;
         }
     }
