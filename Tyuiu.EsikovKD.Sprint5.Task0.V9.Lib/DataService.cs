@@ -1,5 +1,4 @@
 using tyuiu.cources.programming.interfaces.Sprint5;
-using System.Globalization;
 
 namespace Tyuiu.EsikovKD.Sprint5.Task0.V9.Lib
 {
@@ -10,7 +9,7 @@ namespace Tyuiu.EsikovKD.Sprint5.Task0.V9.Lib
             string path = Path.Combine(Path.GetTempPath(), "OutPutFileTask0.txt");
             double y = Math.Pow(x, 3) / (Math.Pow(x, 2) - 1);
             y = Math.Round(y, 3);
-            File.WriteAllText(path, y.ToString(CultureInfo.InvariantCulture));
+            File.WriteAllText(path, y.ToString());
             return path;
         }
     }
