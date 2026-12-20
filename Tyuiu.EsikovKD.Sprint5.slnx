@@ -1,0 +1,37 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task0.V9/Tyuiu.EsikovKD.Sprint5.Task0.V9.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task0.V9.Lib/Tyuiu.EsikovKD.Sprint5.Task0.V9.Lib.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task0.V9.Test/Tyuiu.EsikovKD.Sprint5.Task0.V9.Test.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task1.V16/Tyuiu.EsikovKD.Sprint5.Task1.V16.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task1.V16.Lib/Tyuiu.EsikovKD.Sprint5.Task1.V16.Lib.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task1.V16.Test/Tyuiu.EsikovKD.Sprint5.Task1.V16.Test.csproj" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task2.V6/Tyuiu.EsikovKD.Sprint5.Task2.V6.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task2.V6.Lib/Tyuiu.EsikovKD.Sprint5.Task2.V6.Lib.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task2.V6.Test/Tyuiu.EsikovKD.Sprint5.Task2.V6.Test.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task4.V30/Tyuiu.EsikovKD.Sprint5.Task4.V30.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task4.V30.Lib/Tyuiu.EsikovKD.Sprint5.Task4.V30.Lib.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task4.V30.Test/Tyuiu.EsikovKD.Sprint5.Task4.V30.Test.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task5.V20/Tyuiu.EsikovKD.Sprint5.Task5.V20.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task5.V20.Lib/Tyuiu.EsikovKD.Sprint5.Task5.V20.Lib.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task5.V20.Test/Tyuiu.EsikovKD.Sprint5.Task5.V20.Test.csproj" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task6.V25/Tyuiu.EsikovKD.Sprint5.Task6.V25.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task6.V25.Lib/Tyuiu.EsikovKD.Sprint5.Task6.V25.Lib.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task6.V25.Test/Tyuiu.EsikovKD.Sprint5.Task6.V25.Test.csproj" />
+  </Folder>
+  <Folder Name="/Task7/">
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task7.V1/Tyuiu.EsikovKD.Sprint5.Task7.V1.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task7.V1.Lib/Tyuiu.EsikovKD.Sprint5.Task7.V1.Lib.csproj" />
+    <Project Path="Tyuiu.EsikovKD.Sprint5.Task7.V1.Test/Tyuiu.EsikovKD.Sprint5.Task7.V1.Test.csproj" />
+  </Folder>
+</Solution>
